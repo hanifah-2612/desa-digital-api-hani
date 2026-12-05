@@ -27,4 +27,3 @@ trait UUID
         return 'string';
     }
 }
-```
